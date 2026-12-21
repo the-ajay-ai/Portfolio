@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Ambiguous Set Theory: Human Perception &amp; Uncertainty</text>
+
+  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Human Perception</text>
+  <circle cx="224" cy="355" r="74" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+        <circle cx="224" cy="340" r="24" fill="#7c3aed" opacity="0.25"/>
+        <path d="M175 405 Q224 375 273 405" fill="none" stroke="#5b21b6" stroke-width="3.5" stroke-linecap="round"/>
+        <text x="224" y="472" text-anchor="middle" font-size="16" font-weight="600" fill="#5b21b6">Conscious &amp; Unconscious</text>
+  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">Subjective Uncertainty</text>
+
+  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Ambiguous Model</text>
+  
+    <circle cx="640" cy="339" r="58" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="2.5"/>
+    <circle cx="666" cy="365" r="58" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="2.5"/>
+    <circle cx="640" cy="391" r="58" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-width="2.5"/>
+    <circle cx="614" cy="365" r="58" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2.5"/>
+    <text x="640" y="307" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">T</text>
+    <text x="700" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">PT</text>
+    <text x="640" y="433" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">PF</text>
+    <text x="580" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">F</text>
+    
+  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">4-State Representation</text>
+
+  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Clarity &amp; Action</text>
+  <g transform="translate(946,305)">
+          <rect x="0" y="0" width="220" height="44" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+          <text x="110" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">True / Supported</text>
+          <rect x="0" y="64" width="220" height="44" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+          <text x="110" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#92400e">Partially Certain</text>
+          <rect x="0" y="128" width="220" height="44" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+          <text x="110" y="156" text-anchor="middle" font-size="16" font-weight="700" fill="#991b1b">False / Rejected</text>
+        </g>
+  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">Nuanced Classification</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Ambiguous Sets &amp; MCGDM for Cryptocurrency Investment</text>
+
+  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Market Criteria</text>
+  <g transform="translate(106,280)">
+          <circle cx="52" cy="52" r="40" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+          <text x="52" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="#b45309">₿</text>
+          <circle cx="176" cy="52" r="40" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+          <text x="176" y="62" text-anchor="middle" font-size="30" font-weight="700" fill="#1d4ed8">Ξ</text>
+          <rect x="12" y="122" width="212" height="28" rx="6" fill="#e2e8f0"/>
+          <text x="118" y="141" text-anchor="middle" font-size="14" fill="#334155">Risk · Liquidity · Return</text>
+          <rect x="12" y="162" width="212" height="28" rx="6" fill="#e2e8f0"/>
+          <text x="118" y="181" text-anchor="middle" font-size="14" fill="#334155">Volatility · Adoption</text>
+        </g>
+  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">Expert Evaluations</text>
+
+  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Ambiguous MCGDM</text>
+  
+    <circle cx="640" cy="339" r="58" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="2.5"/>
+    <circle cx="666" cy="365" r="58" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="2.5"/>
+    <circle cx="640" cy="391" r="58" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-width="2.5"/>
+    <circle cx="614" cy="365" r="58" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2.5"/>
+    <text x="640" y="307" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">T</text>
+    <text x="700" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">PT</text>
+    <text x="640" y="433" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">PF</text>
+    <text x="580" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">F</text>
+    
+  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">4-Degree Aggregation</text>
+
+  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Portfolio Ranking</text>
+  
+    <g transform="translate(941,298)">
+      <rect x="0" y="0" width="230" height="32" rx="7" fill="#1d4ed8"/><text x="14" y="21" font-size="14" font-weight="700" fill="#fff">#1  Optimal Choice</text>
+      <rect x="0" y="48" width="188" height="32" rx="7" fill="#3b82f6"/><text x="14" y="69" font-size="14" font-weight="600" fill="#fff">#2  Alternative B</text>
+      <rect x="0" y="96" width="150" height="32" rx="7" fill="#60a5fa"/><text x="14" y="117" font-size="14" font-weight="600" fill="#0f172a">#3  Alternative C</text>
+      <rect x="0" y="144" width="142" height="32" rx="7" fill="#cbd5e1"/><text x="14" y="165" font-size="14" font-weight="600" fill="#334155">#4  Alternative D</text>
+    </g>
+    
+  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">Investment Decision</text>
+</svg>

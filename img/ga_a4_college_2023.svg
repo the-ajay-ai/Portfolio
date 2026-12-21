@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Ambiguous Set Operations, Distances &amp; College Selection</text>
+
+  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Set Operations</text>
+  
+    <circle cx="224" cy="339" r="54" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="2.5"/>
+    <circle cx="250" cy="365" r="54" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="2.5"/>
+    <circle cx="224" cy="391" r="54" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-width="2.5"/>
+    <circle cx="198" cy="365" r="54" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2.5"/>
+    <text x="224" y="307" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">T</text>
+    <text x="284" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">PT</text>
+    <text x="224" y="433" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">PF</text>
+    <text x="164" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">F</text>
+    
+  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">Union · Intersection · Comp.</text>
+
+  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Distance Measures</text>
+  <g transform="translate(515,285)">
+          <rect x="0" y="0" width="250" height="175" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="60" y1="30" x2="60" y2="145" stroke="#94a3b8" stroke-width="1.5"/>
+          <line x1="125" y1="30" x2="125" y2="145" stroke="#94a3b8" stroke-width="1.5"/>
+          <line x1="190" y1="30" x2="190" y2="145" stroke="#94a3b8" stroke-width="1.5"/>
+          <line x1="20" y1="68" x2="230" y2="68" stroke="#94a3b8" stroke-width="1.5"/>
+          <line x1="20" y1="108" x2="230" y2="108" stroke="#94a3b8" stroke-width="1.5"/>
+          <circle cx="60" cy="68" r="10" fill="#1d4ed8"/><circle cx="125" cy="108" r="10" fill="#10b981"/>
+          <circle cx="190" cy="68" r="10" fill="#7c3aed"/>
+          <text x="125" y="164" text-anchor="middle" font-size="14" font-weight="600" fill="#334155">d(A, B) Similarity Matrix</text>
+        </g>
+  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">Membership Comparison</text>
+
+  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Best College Rank</text>
+  
+    <g transform="translate(941,298)">
+      <rect x="0" y="0" width="230" height="32" rx="7" fill="#1d4ed8"/><text x="14" y="21" font-size="14" font-weight="700" fill="#fff">#1  Optimal Choice</text>
+      <rect x="0" y="48" width="188" height="32" rx="7" fill="#3b82f6"/><text x="14" y="69" font-size="14" font-weight="600" fill="#fff">#2  Alternative B</text>
+      <rect x="0" y="96" width="150" height="32" rx="7" fill="#60a5fa"/><text x="14" y="117" font-size="14" font-weight="600" fill="#0f172a">#3  Alternative C</text>
+      <rect x="0" y="144" width="142" height="32" rx="7" fill="#cbd5e1"/><text x="14" y="165" font-size="14" font-weight="600" fill="#334155">#4  Alternative D</text>
+    </g>
+    
+  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">Selection Decision</text>
+</svg>

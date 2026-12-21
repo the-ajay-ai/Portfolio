@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">AECA: Ambiguous-Entropy Clustering for Resting-State fMRIs</text>
+
+  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Brain fMRI Signals</text>
+  <ellipse cx="224" cy="375" rx="108" ry="82" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+        <g stroke="#0369a1" stroke-width="2" opacity="0.7">
+          <line x1="168" y1="345" x2="224" y2="325"/><line x1="224" y1="325" x2="282" y2="352"/>
+          <line x1="168" y1="345" x2="188" y2="415"/><line x1="282" y1="352" x2="262" y2="418"/>
+          <line x1="188" y1="415" x2="262" y2="418"/><line x1="168" y1="345" x2="282" y2="352"/>
+        </g>
+        <circle cx="168" cy="345" r="9" fill="#1d4ed8"/><circle cx="224" cy="325" r="9" fill="#10b981"/>
+        <circle cx="282" cy="352" r="9" fill="#7c3aed"/><circle cx="188" cy="415" r="9" fill="#f59e0b"/>
+        <circle cx="262" cy="418" r="9" fill="#ef4444"/>
+  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">Resting-State ROIs</text>
+
+  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Ambiguous Entropy</text>
+  
+    <circle cx="640" cy="339" r="58" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="2.5"/>
+    <circle cx="666" cy="365" r="58" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="2.5"/>
+    <circle cx="640" cy="391" r="58" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-width="2.5"/>
+    <circle cx="614" cy="365" r="58" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2.5"/>
+    <text x="640" y="307" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">T</text>
+    <text x="700" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">PT</text>
+    <text x="640" y="433" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">PF</text>
+    <text x="580" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">F</text>
+    
+  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">AECA Clustering</text>
+
+  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Functional Network</text>
+  <ellipse cx="1056" cy="375" rx="108" ry="82" fill="#f0f9ff" stroke="#1d4ed8" stroke-width="3"/>
+        <path d="M982 375 C1010 315, 1100 315, 1130 375" fill="none" stroke="#10b981" stroke-width="4"/>
+        <path d="M994 405 C1030 438, 1082 438, 1118 405" fill="none" stroke="#7c3aed" stroke-width="4"/>
+        <circle cx="982" cy="375" r="10" fill="#10b981"/><circle cx="1130" cy="375" r="10" fill="#10b981"/>
+        <circle cx="994" cy="405" r="10" fill="#7c3aed"/><circle cx="1118" cy="405" r="10" fill="#7c3aed"/>
+  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">Connected Clusters</text>
+</svg>
