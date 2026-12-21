@@ -5,31 +5,56 @@
     </marker>
   </defs>
   <rect width="1280" height="720" fill="#ffffff"/>
-  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">AKDC: Ambiguous Kernel Distance Clustering for COVID-19 CT</text>
+  <rect x="0" y="0" width="1280" height="6" fill="#1d4ed8"/>
+  <text x="640" y="68" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">AKDC: Ambiguous Kernel Distance Clustering (COVID-19 CT)</text>
+  <text x="640" y="102" text-anchor="middle" font-size="16" font-weight="500" fill="#64748b">P. Singh &amp; Y.-P. Huang · IEEE Trans. on Systems, Man, and Cybernetics: Systems, 54(10), 6218–6229, 2024</text>
 
-  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">CT Scan Input</text>
-  <ellipse cx="224" cy="375" rx="106" ry="86" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
-        <ellipse cx="182" cy="375" rx="38" ry="58" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
-        <ellipse cx="266" cy="375" rx="38" ry="58" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
-  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">Grayscale Chest CT</text>
+  <rect x="48" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="48" y="138" width="352" height="48" rx="16" fill="#eff6ff"/>
+  <rect x="48" y="170" width="352" height="16" fill="#eff6ff"/>
+  <text x="224" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a8a">1. 4-Value Ambiguous Features</text>
+  <ellipse cx="224" cy="306" rx="96" ry="74" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+        <ellipse cx="186" cy="306" rx="33" ry="50" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+        <ellipse cx="262" cy="306" rx="33" ry="50" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+        <rect x="76" y="408" width="138" height="32" rx="16" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/><text x="145.0" y="429" text-anchor="middle" font-size="13.5" font-weight="600" fill="#065f46">1. True (T)</text>
+        <rect x="232" y="408" width="138" height="32" rx="16" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/><text x="301.0" y="429" text-anchor="middle" font-size="13.5" font-weight="600" fill="#991b1b">2. False (F)</text>
+        <rect x="76" y="456" width="138" height="32" rx="16" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/><text x="145.0" y="477" text-anchor="middle" font-size="13.5" font-weight="600" fill="#92400e">3. True-Amb.</text>
+        <rect x="232" y="456" width="138" height="32" rx="16" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/><text x="301.0" y="477" text-anchor="middle" font-size="13.5" font-weight="600" fill="#5b21b6">4. False-Amb.</text>
+        <text x="224" y="520" text-anchor="middle" font-size="13" fill="#475569">Nonlinear Low-D Feature Space</text>
+  <text x="224" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">CTSC-19 Pixel Ambiguities</text>
 
-  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="414" y1="376" x2="452" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
 
-  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Kernel Distance</text>
-  <circle cx="585" cy="340" r="64" fill="#dbeafe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="7 5"/>
-        <circle cx="695" cy="405" r="60" fill="#fee2e2" fill-opacity="0.6" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
-        <circle cx="570" cy="328" r="6" fill="#1d4ed8"/><circle cx="600" cy="355" r="6" fill="#1d4ed8"/><circle cx="580" cy="360" r="6" fill="#1d4ed8"/>
-        <circle cx="685" cy="395" r="6" fill="#dc2626"/><circle cx="712" cy="416" r="6" fill="#dc2626"/><circle cx="692" cy="422" r="6" fill="#dc2626"/>
-  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">Ambiguous Feature Space</text>
+  <rect x="464" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="464" y="138" width="352" height="48" rx="16" fill="#eef2ff"/>
+  <rect x="464" y="170" width="352" height="16" fill="#eef2ff"/>
+  <text x="640" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#312e81">2. Gaussian Kernel Mapping</text>
+  <circle cx="585" cy="310" r="64" fill="#dbeafe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="7 5"/>
+        <circle cx="695" cy="368" r="58" fill="#fee2e2" fill-opacity="0.6" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+        <circle cx="570" cy="296" r="6" fill="#1d4ed8"/><circle cx="600" cy="324" r="6" fill="#1d4ed8"/><circle cx="580" cy="332" r="6" fill="#1d4ed8"/>
+        <circle cx="685" cy="356" r="6" fill="#dc2626"/><circle cx="712" cy="378" r="6" fill="#dc2626"/><circle cx="692" cy="386" r="6" fill="#dc2626"/>
+        <rect x="498" y="456" width="284" height="32" rx="16" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/><text x="640.0" y="477" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1e3a8a">High-D Gaussian Kernel Function</text>
+        <text x="640" y="518" text-anchor="middle" font-size="12.5" fill="#475569">vs. MKFCM · KGFCM · KIFECMs</text>
+        <text x="640" y="538" text-anchor="middle" font-size="12.5" fill="#475569">FRFCM · IFCM-MS</text>
+  <text x="640" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">AKDC Soft Clustering</text>
 
-  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="830" y1="376" x2="868" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
 
-  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Segmented CT</text>
-  <ellipse cx="1056" cy="375" rx="106" ry="86" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
-        <ellipse cx="1014" cy="375" rx="38" ry="58" fill="#06b6d4" fill-opacity="0.7" stroke="#0e7490" stroke-width="2.5"/>
-        <ellipse cx="1098" cy="375" rx="38" ry="58" fill="#f87171" fill-opacity="0.7" stroke="#b91c1c" stroke-width="2.5"/>
-  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">COVID-19 Region Mask</text>
+  <rect x="880" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="880" y="138" width="352" height="48" rx="16" fill="#ecfdf5"/>
+  <rect x="880" y="170" width="352" height="16" fill="#ecfdf5"/>
+  <text x="1056" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#065f46">3. Superior CT Segmentation</text>
+  <ellipse cx="1056" cy="306" rx="96" ry="74" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+        <ellipse cx="1018" cy="306" rx="33" ry="50" fill="#06b6d4" fill-opacity="0.72" stroke="#0e7490" stroke-width="2.5"/>
+        <ellipse cx="1094" cy="306" rx="33" ry="50" fill="#f87171" fill-opacity="0.72" stroke="#b91c1c" stroke-width="2.5"/>
+        <rect x="922" y="412" width="126" height="32" rx="16" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/><text x="985.0" y="433" text-anchor="middle" font-size="13.5" font-weight="600" fill="#065f46">Dice Index (DI)</text>
+        <rect x="1062" y="412" width="126" height="32" rx="16" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/><text x="1125.0" y="433" text-anchor="middle" font-size="13.5" font-weight="600" fill="#065f46">Jaccard (JI)</text>
+        <rect x="922" y="458" width="126" height="32" rx="16" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/><text x="985.0" y="479" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1e3a8a">SSIM (SI)</text>
+        <rect x="1062" y="458" width="126" height="32" rx="16" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/><text x="1125.0" y="479" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1e3a8a">Corr. Coeff (CC)</text>
+        <text x="1056" y="520" text-anchor="middle" font-size="13.5" font-weight="700" fill="#059669">✓ Outperforms 5 Baselines</text>
+  <text x="1056" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Validated on CTSC-19</text>
+
+  <line x1="48" y1="646" x2="1232" y2="646" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="56" y="680" font-size="14" font-weight="600" fill="#475569">DOI: 10.1109/tsmc.2024.3418411</text>
+  <text x="1224" y="680" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">OpenAlex Citations: 28 · IF = 8.7</text>
 </svg>

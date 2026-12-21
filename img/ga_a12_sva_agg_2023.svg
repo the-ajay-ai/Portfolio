@@ -5,37 +5,60 @@
     </marker>
   </defs>
   <rect width="1280" height="720" fill="#ffffff"/>
-  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Single-Valued Ambiguous Numbers &amp; Aggregation Operators</text>
+  <rect x="0" y="0" width="1280" height="6" fill="#1d4ed8"/>
+  <text x="640" y="68" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">SVAN Model &amp; Three New Aggregation Operators</text>
+  <text x="640" y="102" text-anchor="middle" font-size="16" font-weight="500" fill="#64748b">P. Singh · Decision Analytics Journal (Elsevier), 08, 100260, 2023</text>
 
-  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Ambiguous Inputs</text>
-  <g transform="translate(104,292)" font-size="15" font-weight="600" text-anchor="middle">
-          <rect x="0" y="0" width="240" height="38" rx="8" fill="#d1fae5" stroke="#059669"/><text x="120" y="25" fill="#065f46">A₁ = (T₁, PT₁, PF₁, F₁)</text>
-          <rect x="0" y="54" width="240" height="38" rx="8" fill="#dbeafe" stroke="#1d4ed8"/><text x="120" y="79" fill="#1e3a8a">A₂ = (T₂, PT₂, PF₂, F₂)</text>
-          <rect x="0" y="108" width="240" height="38" rx="8" fill="#ede9fe" stroke="#7c3aed"/><text x="120" y="133" fill="#5b21b6">Aₙ = (Tₙ, PTₙ, PFₙ, Fₙ)</text>
+  <rect x="48" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="48" y="138" width="352" height="48" rx="16" fill="#eff6ff"/>
+  <rect x="48" y="170" width="352" height="16" fill="#eff6ff"/>
+  <text x="224" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a8a">1. SVAN Representation</text>
+  <g transform="translate(88,236)" font-size="15" font-weight="600" text-anchor="middle">
+          <rect x="0" y="0" width="272" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/><text x="136" y="28" fill="#065f46">SVAN₁ = (T₁, PT₁, PF₁, F₁)</text>
+          <rect x="0" y="60" width="272" height="44" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/><text x="136" y="88" fill="#1e3a8a">SVAN₂ = (T₂, PT₂, PF₂, F₂)</text>
+          <rect x="0" y="120" width="272" height="44" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="136" y="148" fill="#5b21b6">SVANₙ = (Tₙ, PTₙ, PFₙ, Fₙ)</text>
         </g>
-  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">SVAN Tuples</text>
+        <rect x="96" y="446" width="256" height="32" rx="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/><text x="224.0" y="467" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">Comparison Functions Defined</text>
+        <rect x="112" y="492" width="224" height="32" rx="16" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/><text x="224.0" y="513" text-anchor="middle" font-size="13.5" font-weight="600" fill="#92400e">Operational Laws for SVANs</text>
+  <text x="224" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Single-Valued Ambiguous Numbers</text>
 
-  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="414" y1="376" x2="452" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
 
-  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Aggregation</text>
-  <circle cx="640" cy="375" r="78" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
-        <text x="640" y="390" text-anchor="middle" font-size="52" font-weight="700" fill="#1d4ed8">⊕</text>
-        <text x="640" y="485" text-anchor="middle" font-size="16" font-weight="600" fill="#334155">Weighted Fusion</text>
-  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">Algebraic Operators</text>
+  <rect x="464" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="464" y="138" width="352" height="48" rx="16" fill="#eef2ff"/>
+  <rect x="464" y="170" width="352" height="16" fill="#eef2ff"/>
+  <text x="640" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#312e81">2. Proposed Operators</text>
+  <g transform="translate(498,238)">
+          <rect x="0" y="0" width="284" height="68" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+          <text x="142" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a8a">AWGO</text>
+          <text x="142" y="51" text-anchor="middle" font-size="12.5" fill="#334155">Ambiguous Weighted Geometric</text>
+          <rect x="0" y="86" width="284" height="68" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+          <text x="142" y="114" text-anchor="middle" font-size="17" font-weight="700" fill="#312e81">AOWGO</text>
+          <text x="142" y="137" text-anchor="middle" font-size="12.5" fill="#334155">Ambiguous Ordered Weighted Geo.</text>
+          <rect x="0" y="172" width="284" height="68" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+          <text x="142" y="200" text-anchor="middle" font-size="17" font-weight="700" fill="#065f46">AHGO</text>
+          <text x="142" y="223" text-anchor="middle" font-size="12.5" fill="#334155">Ambiguous Hybrid Geometric</text>
+        </g>
+        <text x="640" y="516" text-anchor="middle" font-size="13.5" font-weight="600" fill="#475569">MCGDM Method via AWGO &amp; AHGO</text>
+  <text x="640" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">3 Novel Geometric Operators</text>
 
-  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="830" y1="376" x2="868" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
 
-  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Unified Score</text>
-  
-    <g transform="translate(941,298)">
-      <rect x="0" y="0" width="230" height="32" rx="7" fill="#1d4ed8"/><text x="14" y="21" font-size="14" font-weight="700" fill="#fff">#1  Optimal Choice</text>
-      <rect x="0" y="48" width="188" height="32" rx="7" fill="#3b82f6"/><text x="14" y="69" font-size="14" font-weight="600" fill="#fff">#2  Alternative B</text>
-      <rect x="0" y="96" width="150" height="32" rx="7" fill="#60a5fa"/><text x="14" y="117" font-size="14" font-weight="600" fill="#0f172a">#3  Alternative C</text>
-      <rect x="0" y="144" width="142" height="32" rx="7" fill="#cbd5e1"/><text x="14" y="165" font-size="14" font-weight="600" fill="#334155">#4  Alternative D</text>
-    </g>
-    
-  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">Group Synthesis</text>
+  <rect x="880" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="880" y="138" width="352" height="48" rx="16" fill="#ecfdf5"/>
+  <rect x="880" y="170" width="352" height="16" fill="#ecfdf5"/>
+  <text x="1056" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#065f46">3. Car Selection Case Study</text>
+  <g transform="translate(924,252)">
+          <rect x="0" y="0" width="264" height="38" rx="8" fill="#059669"/><text x="16" y="24" font-size="15" font-weight="700" fill="#fff">#1  Recommended Car</text>
+          <rect x="0" y="54" width="218" height="36" rx="8" fill="#1d4ed8"/><text x="16" y="77" font-size="14" font-weight="600" fill="#fff">#2  Alternative Car B</text>
+          <rect x="0" y="106" width="176" height="36" rx="8" fill="#60a5fa"/><text x="16" y="129" font-size="14" font-weight="600" fill="#0f172a">#3  Alternative C</text>
+          <rect x="0" y="158" width="146" height="36" rx="8" fill="#cbd5e1"/><text x="16" y="181" font-size="14" font-weight="600" fill="#334155">#4  Alternative D</text>
+        </g>
+        <text x="1056" y="492" text-anchor="middle" font-size="14" fill="#334155">Real-Time Customer Car Selection</text>
+        <text x="1056" y="520" text-anchor="middle" font-size="13.5" font-weight="600" fill="#059669">✓ Properties &amp; Examples Verified</text>
+  <text x="1056" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Group Decision Recommendation</text>
+
+  <line x1="48" y1="646" x2="1232" y2="646" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="56" y="680" font-size="14" font-weight="600" fill="#475569">DOI: 10.1016/j.dajour.2023.100260</text>
+  <text x="1224" y="680" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">OpenAlex Citations: 27 · Scopus</text>
 </svg>

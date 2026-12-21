@@ -5,41 +5,55 @@
     </marker>
   </defs>
   <rect width="1280" height="720" fill="#ffffff"/>
-  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Ambiguous Sets, Weibull Distribution &amp; Vendor Selection</text>
+  <rect x="0" y="0" width="1280" height="6" fill="#1d4ed8"/>
+  <text x="640" y="68" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">MCGDM via Ambiguous Sets &amp; Weibull Distribution</text>
+  <text x="640" y="102" text-anchor="middle" font-size="16" font-weight="500" fill="#64748b">P. Singh &amp; T.W. Liao · Systems and Soft Computing (Elsevier), 7, 200283, 2025</text>
 
-  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Vendor Criteria</text>
-  <g transform="translate(104,288)">
-          <rect x="0" y="0" width="240" height="44" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
-          <text x="120" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#1e3a8a">Cost &amp; Quality</text>
-          <rect x="0" y="62" width="240" height="44" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
-          <text x="120" y="90" text-anchor="middle" font-size="16" font-weight="600" fill="#065f46">Delivery &amp; Reliability</text>
-          <rect x="0" y="124" width="240" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
-          <text x="120" y="152" text-anchor="middle" font-size="16" font-weight="600" fill="#92400e">Service Support</text>
+  <rect x="48" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="48" y="138" width="352" height="48" rx="16" fill="#eff6ff"/>
+  <rect x="48" y="170" width="352" height="16" fill="#eff6ff"/>
+  <text x="224" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a8a">1. SVA-AS &amp; Weibull Input</text>
+  <line x1="94" y1="425" x2="356" y2="425" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+        <line x1="94" y1="425" x2="94" y2="235" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+        <path d="M94 425 C128 242, 188 232, 238 338 S310 416, 352 420" fill="#bfdbfe" fill-opacity="0.55" stroke="#1d4ed8" stroke-width="4"/>
+        <text x="235" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8">Weibull Membership</text>
+        <rect x="86" y="452" width="130" height="32" rx="16" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/><text x="151.0" y="473" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1e3a8a">A-AS / SVA-AS</text>
+        <rect x="226" y="452" width="130" height="32" rx="16" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/><text x="291.0" y="473" text-anchor="middle" font-size="13.5" font-weight="600" fill="#92400e">Entropy Weights</text>
+        <rect x="128" y="498" width="192" height="32" rx="16" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/><text x="224.0" y="519" text-anchor="middle" font-size="13.5" font-weight="600" fill="#075985">Group Decision Makers</text>
+  <text x="224" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Ambiguous Event Sets</text>
+
+  <line x1="414" y1="376" x2="452" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="464" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="464" y="138" width="352" height="48" rx="16" fill="#eef2ff"/>
+  <rect x="464" y="170" width="352" height="16" fill="#eef2ff"/>
+  <text x="640" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#312e81">2. Proposed Operator (AWMO)</text>
+  <circle cx="640" cy="318" r="72" fill="#eef2ff" stroke="#4338ca" stroke-width="3"/>
+        <text x="640" y="308" text-anchor="middle" font-size="22" font-weight="700" fill="#312e81">AWMO</text>
+        <text x="640" y="332" text-anchor="middle" font-size="12.5" font-weight="600" fill="#4f46e5">Weighted Mean</text>
+        <text x="640" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#4f46e5">Operator</text>
+        <rect x="504" y="418" width="272" height="32" rx="16" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/><text x="640.0" y="439" text-anchor="middle" font-size="13.5" font-weight="600" fill="#5b21b6">Extends AWGO (Weighted Geometric)</text>
+        <rect x="524" y="464" width="232" height="32" rx="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/><text x="640.0" y="485" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">New Definitions &amp; Theorems</text>
+        <rect x="534" y="510" width="212" height="32" rx="16" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/><text x="640.0" y="531" text-anchor="middle" font-size="13.5" font-weight="600" fill="#065f46">Robust Group Aggregation</text>
+  <text x="640" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Balanced Preference Fusion</text>
+
+  <line x1="830" y1="376" x2="868" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="880" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="880" y="138" width="352" height="48" rx="16" fill="#ecfdf5"/>
+  <rect x="880" y="170" width="352" height="16" fill="#ecfdf5"/>
+  <text x="1056" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#065f46">3. Office Supplies Vendor Rank</text>
+  <g transform="translate(924,250)">
+          <rect x="0" y="0" width="264" height="38" rx="8" fill="#059669"/><text x="16" y="24" font-size="15" font-weight="700" fill="#fff">#1  Optimal Vendor</text>
+          <rect x="0" y="54" width="218" height="36" rx="8" fill="#1d4ed8"/><text x="16" y="77" font-size="14" font-weight="600" fill="#fff">#2  Candidate Vendor B</text>
+          <rect x="0" y="106" width="176" height="36" rx="8" fill="#60a5fa"/><text x="16" y="129" font-size="14" font-weight="600" fill="#0f172a">#3  Candidate C</text>
+          <rect x="0" y="158" width="146" height="36" rx="8" fill="#cbd5e1"/><text x="16" y="181" font-size="14" font-weight="600" fill="#334155">#4  Candidate D</text>
         </g>
-  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">Multi-Criteria Input</text>
+        <text x="1056" y="492" text-anchor="middle" font-size="14" fill="#334155">Medium-Sized Enterprise Case Study</text>
+        <text x="1056" y="520" text-anchor="middle" font-size="13.5" font-weight="600" fill="#059669">✓ Comparative Evaluation Validated</text>
+  <text x="1056" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Optimal Vendor Selected</text>
 
-  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
-
-  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Weibull + Ambiguous</text>
-  <line x1="510" y1="470" x2="770" y2="470" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
-        <line x1="510" y1="470" x2="510" y2="275" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
-        <path d="M510 470 C540 290, 595 280, 645 380 S720 462, 765 466" fill="#dbeafe" fill-opacity="0.55" stroke="#1d4ed8" stroke-width="4"/>
-        <text x="640" y="315" text-anchor="middle" font-size="16" font-weight="600" fill="#1d4ed8">Weibull Weighting</text>
-  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">Aggregation Operators</text>
-
-  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
-
-  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Optimal Vendor</text>
-  
-    <g transform="translate(941,298)">
-      <rect x="0" y="0" width="230" height="32" rx="7" fill="#1d4ed8"/><text x="14" y="21" font-size="14" font-weight="700" fill="#fff">#1  Optimal Choice</text>
-      <rect x="0" y="48" width="188" height="32" rx="7" fill="#3b82f6"/><text x="14" y="69" font-size="14" font-weight="600" fill="#fff">#2  Alternative B</text>
-      <rect x="0" y="96" width="150" height="32" rx="7" fill="#60a5fa"/><text x="14" y="117" font-size="14" font-weight="600" fill="#0f172a">#3  Alternative C</text>
-      <rect x="0" y="144" width="142" height="32" rx="7" fill="#cbd5e1"/><text x="14" y="165" font-size="14" font-weight="600" fill="#334155">#4  Alternative D</text>
-    </g>
-    
-  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">Office Supplies Selection</text>
+  <line x1="48" y1="646" x2="1232" y2="646" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="56" y="680" font-size="14" font-weight="600" fill="#475569">DOI: 10.1016/j.sasc.2025.200283</text>
+  <text x="1224" y="680" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">OpenAlex Citations: 7 · IF = 3.6</text>
 </svg>

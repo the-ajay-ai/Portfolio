@@ -5,38 +5,56 @@
     </marker>
   </defs>
   <rect width="1280" height="720" fill="#ffffff"/>
-  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Ambiguous Edge Detection for COVID-19 CT Scans</text>
+  <rect x="0" y="0" width="1280" height="6" fill="#1d4ed8"/>
+  <text x="640" y="68" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">AEDM: Ambiguous Edge Detection for COVID-19 CT Scans</text>
+  <text x="640" y="102" text-anchor="middle" font-size="16" font-weight="500" fill="#64748b">P. Singh &amp; Y.-P. Huang · IEEE Trans. on Systems, Man, and Cybernetics: Systems, 54(1), 352–364, 2024</text>
 
-  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Raw CT Slice</text>
-  <ellipse cx="224" cy="375" rx="106" ry="86" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
-        <ellipse cx="182" cy="375" rx="38" ry="58" fill="#64748b"/>
-        <ellipse cx="266" cy="375" rx="38" ry="58" fill="#64748b"/>
-  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">Noisy Intensity Field</text>
+  <rect x="48" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="48" y="138" width="352" height="48" rx="16" fill="#eff6ff"/>
+  <rect x="48" y="170" width="352" height="16" fill="#eff6ff"/>
+  <text x="224" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a8a">1. Challenging CT Scans</text>
+  <ellipse cx="224" cy="306" rx="96" ry="74" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+        <ellipse cx="186" cy="306" rx="33" ry="50" fill="#64748b"/>
+        <ellipse cx="262" cy="306" rx="33" ry="50" fill="#64748b"/>
+        <rect x="78" y="408" width="292" height="32" rx="16" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/><text x="224.0" y="429" text-anchor="middle" font-size="13.5" font-weight="600" fill="#991b1b">Broken, Blurred &amp; Ambiguous Edges</text>
+        <rect x="78" y="454" width="292" height="32" rx="16" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/><text x="224.0" y="475" text-anchor="middle" font-size="13.5" font-weight="600" fill="#92400e">High Noise &amp; Low Resolution</text>
+        <text x="224" y="520" text-anchor="middle" font-size="13" fill="#475569">Supplement to RT-PCR Diagnosis</text>
+  <text x="224" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Heterogeneous Pixel Intensity</text>
 
-  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="414" y1="376" x2="452" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
 
-  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Ambiguous Gradient</text>
-  
-    <circle cx="640" cy="339" r="58" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="2.5"/>
-    <circle cx="666" cy="365" r="58" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="2.5"/>
-    <circle cx="640" cy="391" r="58" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-width="2.5"/>
-    <circle cx="614" cy="365" r="58" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2.5"/>
-    <text x="640" y="307" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">T</text>
-    <text x="700" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">PT</text>
-    <text x="640" y="433" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">PF</text>
-    <text x="580" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">F</text>
-    
-  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">4-Value Edge Map</text>
+  <rect x="464" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="464" y="138" width="352" height="48" rx="16" fill="#eef2ff"/>
+  <rect x="464" y="170" width="352" height="16" fill="#eef2ff"/>
+  <text x="640" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#312e81">2. Ambiguous Edge Method</text>
+  <rect x="506" y="244" width="268" height="72" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="2.5"/>
+        <text x="640" y="276" text-anchor="middle" font-size="22" font-weight="700" fill="#312e81">AEDM</text>
+        <text x="640" y="300" text-anchor="middle" font-size="13" font-weight="600" fill="#4f46e5">Ambiguous Set (AS) Theory</text>
+        <text x="640" y="352" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">Works with Minimal CT Scans</text>
+        <rect x="502" y="378" width="276" height="32" rx="16" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/><text x="640.0" y="399" text-anchor="middle" font-size="13.5" font-weight="600" fill="#065f46">No Large ML Training Set Needed</text>
+        <text x="640" y="446" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">3 Severity Categories Simulated:</text>
+        <rect x="488" y="466" width="94" height="32" rx="16" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/><text x="535.0" y="487" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1e3a8a">LI (Low)</text>
+        <rect x="590" y="466" width="102" height="32" rx="16" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/><text x="641.0" y="487" text-anchor="middle" font-size="13.5" font-weight="600" fill="#92400e">MI (Mod.)</text>
+        <rect x="700" y="466" width="102" height="32" rx="16" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/><text x="751.0" y="487" text-anchor="middle" font-size="13.5" font-weight="600" fill="#991b1b">SI (Sev.)</text>
+  <text x="640" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Ambiguous Pixel Processing</text>
 
-  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="830" y1="376" x2="868" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
 
-  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Detected Contours</text>
-  <ellipse cx="1056" cy="375" rx="106" ry="86" fill="#0f172a"/>
-        <ellipse cx="1014" cy="375" rx="38" ry="58" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
-        <ellipse cx="1098" cy="375" rx="38" ry="58" fill="none" stroke="#fb7185" stroke-width="3.5"/>
-        <ellipse cx="1056" cy="375" rx="100" ry="80" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">Crisp Lesion Boundaries</text>
+  <rect x="880" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="880" y="138" width="352" height="48" rx="16" fill="#ecfdf5"/>
+  <rect x="880" y="170" width="352" height="16" fill="#ecfdf5"/>
+  <text x="1056" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#065f46">3. Sharp Boundary Maps</text>
+  <ellipse cx="1056" cy="316" rx="98" ry="76" fill="#0f172a"/>
+        <ellipse cx="1018" cy="316" rx="34" ry="52" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
+        <ellipse cx="1094" cy="316" rx="34" ry="52" fill="none" stroke="#fb7185" stroke-width="3.5"/>
+        <ellipse cx="1056" cy="316" rx="92" ry="70" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="5 4"/>
+        <rect x="920" y="426" width="272" height="92" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+        <text x="1056" y="458" text-anchor="middle" font-size="14.5" font-weight="700" fill="#065f46">Clear Infectious Boundaries</text>
+        <text x="1056" y="482" text-anchor="middle" font-size="13" fill="#047857">Across LI, MI &amp; SI CT Cases</text>
+        <text x="1056" y="504" text-anchor="middle" font-size="13" font-weight="600" fill="#059669">✓ Beats Standard Edge Detectors</text>
+  <text x="1056" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Improved Diagnostic Clarity</text>
+
+  <line x1="48" y1="646" x2="1232" y2="646" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="56" y="680" font-size="14" font-weight="600" fill="#475569">DOI: 10.1109/tsmc.2023.3307393</text>
+  <text x="1224" y="680" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">OpenAlex Citations: 29 · IF = 8.7</text>
 </svg>

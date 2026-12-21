@@ -5,52 +5,70 @@
     </marker>
   </defs>
   <rect width="1280" height="720" fill="#ffffff"/>
-  <text x="640" y="92" text-anchor="middle" font-size="32" font-weight="700" fill="#0f172a">Data-Driven Ambiguous Cognitive Map for Supply Chains</text>
+  <rect x="0" y="0" width="1280" height="6" fill="#1d4ed8"/>
+  <text x="640" y="68" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">Data-Driven Ambiguous Cognitive Map (ACM) for Supply Chains</text>
+  <text x="640" y="102" text-anchor="middle" font-size="16" font-weight="500" fill="#64748b">P. Singh · Journal of Computational Mathematics and Data Science (Elsevier), 14, 100110, 2025</text>
 
-  <rect x="48" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="224" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Supply Factors</text>
+  <rect x="48" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="48" y="138" width="352" height="48" rx="16" fill="#eff6ff"/>
+  <rect x="48" y="170" width="352" height="16" fill="#eff6ff"/>
+  <text x="224" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a8a">1. FCM Limitations</text>
+  <g transform="translate(88,236)">
+          <rect x="0" y="0" width="272" height="72" rx="10" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+          <text x="136" y="29" text-anchor="middle" font-size="15" font-weight="700" fill="#991b1b">Imprecise Inputs</text>
+          <text x="136" y="52" text-anchor="middle" font-size="13" fill="#7f1d1d">Quantifying uncertain relations</text>
+          <rect x="0" y="92" width="272" height="72" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+          <text x="136" y="121" text-anchor="middle" font-size="15" font-weight="700" fill="#92400e">High Complexity</text>
+          <text x="136" y="144" text-anchor="middle" font-size="13" fill="#78350f">Many activation levels &amp; links</text>
+          <rect x="0" y="184" width="272" height="72" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+          <text x="136" y="213" text-anchor="middle" font-size="15" font-weight="700" fill="#5b21b6">Random Weights</text>
+          <text x="136" y="236" text-anchor="middle" font-size="13" fill="#4c1d95">Unreliable thresholds in FCMs</text>
+        </g>
+  <text x="224" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Traditional FCM Challenges</text>
+
+  <line x1="414" y1="376" x2="452" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="464" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="464" y="138" width="352" height="48" rx="16" fill="#eef2ff"/>
+  <rect x="464" y="170" width="352" height="16" fill="#eef2ff"/>
+  <text x="640" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#312e81">2. 4-State Mathematical ACM</text>
+  <circle cx="640" cy="306" r="54" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="2.5"/>
+        <circle cx="670" cy="336" r="54" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="2.5"/>
+        <circle cx="640" cy="366" r="54" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-width="2.5"/>
+        <circle cx="610" cy="336" r="54" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2.5"/>
+        <text x="640" y="242" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">True (T)</text>
+        <text x="748" y="340" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">PT</text>
+        <text x="640" y="438" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">PF</text>
+        <text x="532" y="340" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">False (F)</text>
+        <rect x="502" y="466" width="276" height="32" rx="16" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/><text x="640.0" y="487" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1e3a8a">Formula-Derived Causal Weights</text>
+        <rect x="526" y="510" width="228" height="32" rx="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/><text x="640.0" y="531" text-anchor="middle" font-size="13.5" font-weight="600" fill="#334155">Replaces Random Selection</text>
+  <text x="640" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Ambiguous Cognitive Map</text>
+
+  <line x1="830" y1="376" x2="868" y2="376" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="880" y="138" width="352" height="476" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="880" y="138" width="352" height="48" rx="16" fill="#ecfdf5"/>
+  <rect x="880" y="170" width="352" height="16" fill="#ecfdf5"/>
+  <text x="1056" y="170" text-anchor="middle" font-size="19" font-weight="700" fill="#065f46">3. Rank-Based Prioritization</text>
   <g stroke="#94a3b8" stroke-width="2">
-          <line x1="145" y1="305" x2="295" y2="305"/>
-          <line x1="145" y1="305" x2="145" y2="445"/>
-          <line x1="295" y1="305" x2="295" y2="445"/>
-          <line x1="145" y1="445" x2="295" y2="445"/>
-          <line x1="145" y1="305" x2="295" y2="445"/>
+          <line x1="978" y1="286" x2="1134" y2="286"/>
+          <line x1="978" y1="286" x2="978" y2="412"/>
+          <line x1="1134" y1="286" x2="1134" y2="412"/>
+          <line x1="978" y1="412" x2="1134" y2="412"/>
+          <line x1="978" y1="286" x2="1134" y2="412"/>
         </g>
         <g font-size="13" font-weight="700" text-anchor="middle" fill="#fff">
-          <circle cx="145" cy="305" r="32" fill="#1d4ed8"/><text x="145" y="310">Demand</text>
-          <circle cx="295" cy="305" r="32" fill="#0d9488"/><text x="295" y="310">Cost</text>
-          <circle cx="145" cy="445" r="32" fill="#7c3aed"/><text x="145" y="450">Risk</text>
-          <circle cx="295" cy="445" r="32" fill="#d97706"/><text x="295" y="450">Stock</text>
+          <circle cx="978" cy="286" r="36" fill="#059669"/><text x="978" y="282">Key</text><text x="978" y="299">State #1</text>
+          <circle cx="1134" cy="286" r="32" fill="#1d4ed8"/><text x="1134" y="291">State #2</text>
+          <circle cx="978" cy="412" r="30" fill="#6366f1"/><text x="978" y="417">State #3</text>
+          <circle cx="1134" cy="412" r="28" fill="#64748b"/><text x="1134" y="417">State #4</text>
         </g>
-  <text x="224" y="548" text-anchor="middle" font-size="17" fill="#475569">Causal Concepts</text>
+        <rect x="920" y="476" width="272" height="58" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="1.5"/>
+        <text x="1056" y="501" text-anchor="middle" font-size="14" font-weight="700" fill="#065f46">Actionable Supply Chain Ranking</text>
+        <text x="1056" y="522" text-anchor="middle" font-size="12.5" fill="#047857">AI-Driven Decisions Under Uncertainty</text>
+  <text x="1056" y="582" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Most Influential Variable</text>
 
-  <line x1="414" y1="380" x2="452" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
-
-  <rect x="464" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="640" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Ambiguous Map</text>
-  
-    <circle cx="640" cy="339" r="58" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-width="2.5"/>
-    <circle cx="666" cy="365" r="58" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-width="2.5"/>
-    <circle cx="640" cy="391" r="58" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-width="2.5"/>
-    <circle cx="614" cy="365" r="58" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2.5"/>
-    <text x="640" y="307" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">T</text>
-    <text x="700" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">PT</text>
-    <text x="640" y="433" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">PF</text>
-    <text x="580" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">F</text>
-    
-  <text x="640" y="548" text-anchor="middle" font-size="17" fill="#475569">Weighted Causal Links</text>
-
-  <line x1="830" y1="380" x2="868" y2="380" stroke="#1e293b" stroke-width="3" marker-end="url(#arr)"/>
-
-  <rect x="880" y="155" width="352" height="450" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="1056" y="216" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">Decision Outcome</text>
-  <g transform="translate(940,305)">
-          <rect x="0" y="0" width="232" height="44" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
-          <text x="116" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">Lower Bottlenecks</text>
-          <rect x="0" y="62" width="232" height="44" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
-          <text x="116" y="90" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Resilient Flow</text>
-          <rect x="0" y="124" width="232" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
-          <text x="116" y="152" text-anchor="middle" font-size="16" font-weight="700" fill="#5b21b6">Dynamic Control</text>
-        </g>
-  <text x="1056" y="548" text-anchor="middle" font-size="17" fill="#475569">Supply Chain Optimization</text>
+  <line x1="48" y1="646" x2="1232" y2="646" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="56" y="680" font-size="14" font-weight="600" fill="#475569">DOI: 10.1016/j.jcmds.2025.100110</text>
+  <text x="1224" y="680" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">OpenAlex Citations: 8 · Scopus</text>
 </svg>
