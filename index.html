@@ -1221,6 +1221,28 @@
             color: var(--text-muted);
         }
 
+        .ga-paper-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 10px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-soft);
+            border: 1px solid #bfdbfe;
+            padding: 5px 12px;
+            border-radius: 7px;
+            text-decoration: none;
+            transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+        }
+
+        .ga-paper-link:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+        }
+
         .ga-controls {
             display: flex;
             align-items: center;
@@ -1971,7 +1993,7 @@
     <!-- Section 1: Quantum Optimization Algorithms -->
     <section class="ga-section">
         <div class="ga-section-header">
-            <h4 class="ga-section-title">Quantum Optimization Algorithms <span class="ga-count-pill">3 Papers</span></h4>
+            <h4 class="ga-section-title">Quantum Optimization Algorithms <span class="ga-count-pill">2 Papers</span></h4>
         </div>
         <div class="ga-slider" data-slider="opt" data-index="0">
             <div class="ga-track">
@@ -1982,15 +2004,7 @@
                     <div class="ga-caption">
                         <h5>The Fast Forward Quantum Optimization Algorithm: A study of convergence and novel unconstrained optimization</h5>
                         <p><strong>P. Singh</strong> · <em>Computer Methods in Applied Mechanics and Engineering</em> (Elsevier), 443, 118039, 2025 <span class="if-badge">IF = 7.6</span></p>
-                    </div>
-                </div>
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_q2_qwoa_tsp_2025.jpg" alt="Graphical Abstract: Quantum Wavefunction Optimization Algorithm for TSP">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>Quantum Wavefunction Optimization Algorithm: Application in Solving Traveling Salesman Problem</h5>
-                        <p><strong>P. Singh</strong> · <em>International Journal of Machine Learning and Cybernetics</em> (Springer), 16, 3557–3585, 2025 <span class="if-badge">IF = 2.9</span></p>
+                        <a href="https://doi.org/10.1016/j.cma.2025.118039" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
                 <div class="ga-slide">
@@ -2000,6 +2014,7 @@
                     <div class="ga-caption">
                         <h5>Solving multi-objective optimization problem of convolutional neural network using fast forward quantum optimization algorithm: Application in digital image classification</h5>
                         <p><strong>P. Singh</strong> and M. K. Muchahari · <em>Advances in Engineering Software</em> (Elsevier), 176, 103370, 2023 <span class="if-badge">IF = 6.3</span></p>
+                        <a href="https://doi.org/10.1016/j.advengsoft.2022.103370" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
             </div>
@@ -2011,9 +2026,8 @@
                 <div class="ga-dots">
                     <button type="button" class="ga-dot active" aria-label="Slide 1" onclick="setGaSlider('opt', 0)"></button>
                     <button type="button" class="ga-dot" aria-label="Slide 2" onclick="setGaSlider('opt', 1)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 3" onclick="setGaSlider('opt', 2)"></button>
                 </div>
-                <div class="ga-counter">1 / 3</div>
+                <div class="ga-counter">1 / 2</div>
             </div>
         </div>
     </section>
@@ -2021,7 +2035,7 @@
     <!-- Section 2: Quantum Image Segmentation -->
     <section class="ga-section">
         <div class="ga-section-header">
-            <h4 class="ga-section-title">Quantum Image Segmentation <span class="ga-count-pill">2 Papers</span></h4>
+            <h4 class="ga-section-title">Quantum Image Segmentation <span class="ga-count-pill">1 Paper</span></h4>
         </div>
         <div class="ga-slider" data-slider="seg" data-index="0">
             <div class="ga-track">
@@ -2032,15 +2046,7 @@
                     <div class="ga-caption">
                         <h5>A Quantum-Clustering Optimization Method for COVID-19 CT Scan Image Segmentation</h5>
                         <p><strong>P. Singh</strong> and S. S. Bose · <em>Expert Systems With Applications</em> (Elsevier), 185, 115637, 2021 <span class="if-badge">IF = 9.4</span></p>
-                    </div>
-                </div>
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_q6_crops_2020.svg" alt="Graphical Abstract: Type-2 Fuzzy Clustering and Quantum Optimization for Crops Image Segmentation">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>A Type-2 Fuzzy Clustering and Quantum Optimization Approach for Crops Image Segmentation</h5>
-                        <p>Y.-P. Huang, <strong>P. Singh</strong>, Wen-Lin Kuo and Hung-Chi Chu · <em>International Journal of Fuzzy Systems</em> (Springer), 23, 615–629, 2020 <span class="if-badge">IF = 3.1</span></p>
+                        <a href="https://doi.org/10.1016/j.eswa.2021.115637" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
             </div>
@@ -2051,9 +2057,8 @@
                 </div>
                 <div class="ga-dots">
                     <button type="button" class="ga-dot active" aria-label="Slide 1" onclick="setGaSlider('seg', 0)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 2" onclick="setGaSlider('seg', 1)"></button>
                 </div>
-                <div class="ga-counter">1 / 2</div>
+                <div class="ga-counter">1 / 1</div>
             </div>
         </div>
     </section>
@@ -2061,7 +2066,7 @@
     <!-- Section 3: Quantum Time Series Forecasting -->
     <section class="ga-section">
         <div class="ga-section-header">
-            <h4 class="ga-section-title">Quantum Time Series Forecasting <span class="ga-count-pill">4 Papers</span></h4>
+            <h4 class="ga-section-title">Quantum Time Series Forecasting <span class="ga-count-pill">2 Papers</span></h4>
         </div>
         <div class="ga-slider" data-slider="tsf" data-index="0">
             <div class="ga-track">
@@ -2072,6 +2077,7 @@
                     <div class="ga-caption">
                         <h5>FQTSFM: A fuzzy-quantum time series forecasting model</h5>
                         <p><strong>P. Singh</strong> · <em>Information Sciences</em> (Elsevier), 556, 57–79, 2021 <span class="if-badge">IF = 6.0</span></p>
+                        <a href="https://doi.org/10.1016/j.ins.2021.02.024" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
                 <div class="ga-slide">
@@ -2081,24 +2087,7 @@
                     <div class="ga-caption">
                         <h5>A New Hybrid Time Series Forecasting Model Based on the Neutrosophic Set and Quantum Optimization</h5>
                         <p><strong>P. Singh</strong> and Y.-P. Huang · <em>Computers in Industry</em> (Elsevier), 111, 121–139, 2019 <span class="if-badge">IF = 10.0</span></p>
-                    </div>
-                </div>
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_q8_taiex_2019.svg" alt="Graphical Abstract: Hybrid Fuzzy Quantum Time Series and Linear Programming">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>A hybrid fuzzy quantum time series and linear programming model: Special application on TAIEX index dataset</h5>
-                        <p><strong>P. Singh</strong>, G. Dhiman, S. Guo, R. Maini, H. Kaur, A. Kaur, H. Kaur, J. Singh and N. Singh · <em>Modern Physics Letters A</em> (World Scientific), 34(25), 1950201, 2019 <span class="if-badge">IF = 1.5</span></p>
-                    </div>
-                </div>
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_q9_schrodinger_2018.svg" alt="Graphical Abstract: Quantum Time Series Forecasting using Graph and Schrödinger Equations">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>A Quantum Approach for Time Series Data Forecasting Based on Graph and Schrödinger Equations Methods</h5>
-                        <p><strong>P. Singh</strong>, G. Dhiman, and A. Kaur · <em>Modern Physics Letters A</em> (World Scientific), 33(35), 1850208–1850231, 2018 <span class="if-badge">IF = 1.5</span></p>
+                        <a href="https://doi.org/10.1016/j.compind.2019.06.004" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
             </div>
@@ -2110,10 +2099,8 @@
                 <div class="ga-dots">
                     <button type="button" class="ga-dot active" aria-label="Slide 1" onclick="setGaSlider('tsf', 0)"></button>
                     <button type="button" class="ga-dot" aria-label="Slide 2" onclick="setGaSlider('tsf', 1)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 3" onclick="setGaSlider('tsf', 2)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 4" onclick="setGaSlider('tsf', 3)"></button>
                 </div>
-                <div class="ga-counter">1 / 4</div>
+                <div class="ga-counter">1 / 2</div>
             </div>
         </div>
     </section>
@@ -2171,19 +2158,10 @@
     <!-- AST Section 1: Decision-Making & Cognitive Maps -->
     <section class="ga-section">
         <div class="ga-section-header">
-            <h4 class="ga-section-title">Decision-Making &amp; Cognitive Maps <span class="ga-count-pill">5 Papers</span></h4>
+            <h4 class="ga-section-title">Decision-Making &amp; Cognitive Maps <span class="ga-count-pill">3 Papers</span></h4>
         </div>
         <div class="ga-slider" data-slider="ast-dm" data-index="0">
             <div class="ga-track">
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_a1_crypto_2026.svg" alt="Graphical Abstract: Cryptocurrency Investment Decision-Making">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>Enhancing Cryptocurrency Investment Decision-Making Through Ambiguous Sets and Multi-Criteria Group Decision-Making</h5>
-                        <p><strong>P. Singh</strong> · <em>International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems</em> (World Scientific), 34 (1), 91–116, 2026 <span class="if-badge">IF = 1.0</span></p>
-                    </div>
-                </div>
                 <div class="ga-slide">
                     <div class="ga-img-wrap">
                         <img src="img/ga_a2_vendor_2025.svg" alt="Graphical Abstract: Vendor Selection using Ambiguous Sets and Weibull Distribution">
@@ -2191,6 +2169,7 @@
                     <div class="ga-caption">
                         <h5>Multi-criteria group decision-making using ambiguous sets, Weibull distribution, and aggregation operators: A case study in optimal vendor selection for office supplies</h5>
                         <p><strong>P. Singh</strong> and T.W. Liao · <em>Systems and Soft Computing</em> (Elsevier), 7, 200283, 2025 <span class="if-badge">IF = 3.6</span></p>
+                        <a href="https://doi.org/10.1016/j.sasc.2025.200283" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
                 <div class="ga-slide">
@@ -2200,15 +2179,7 @@
                     <div class="ga-caption">
                         <h5>Data-Driven Ambiguous Cognitive Map for Complex Decision-Making in Supply Chain Management</h5>
                         <p><strong>P. Singh</strong> · <em>Journal of Computational Mathematics and Data Science</em> (Elsevier), 14, 100110, 2025 <span class="if-badge">Scopus</span></p>
-                    </div>
-                </div>
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_a4_college_2023.svg" alt="Graphical Abstract: Ambiguous Set Operations and College Selection">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>Membership functions, set-theoretic operations, distance measurement methods based on ambiguous set theory: A solution to a decision-making problem in selecting the appropriate colleges</h5>
-                        <p><strong>P. Singh</strong> and Y.-P. Huang · <em>International Journal of Fuzzy Systems</em> (Springer), 25, 1311–1326, 2023 <span class="if-badge">IF = 3.1</span></p>
+                        <a href="https://doi.org/10.1016/j.jcmds.2025.100110" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
                 <div class="ga-slide">
@@ -2218,6 +2189,7 @@
                     <div class="ga-caption">
                         <h5>An investigation of ambiguous sets and their application to decision-making from partial order to lattice ambiguous sets</h5>
                         <p><strong>P. Singh</strong> · <em>Decision Analytics Journal</em> (Elsevier), 08, 100286, 2023 <span class="if-badge">Scopus</span></p>
+                        <a href="https://doi.org/10.1016/j.dajour.2023.100286" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
             </div>
@@ -2230,10 +2202,8 @@
                     <button type="button" class="ga-dot active" aria-label="Slide 1" onclick="setGaSlider('ast-dm', 0)"></button>
                     <button type="button" class="ga-dot" aria-label="Slide 2" onclick="setGaSlider('ast-dm', 1)"></button>
                     <button type="button" class="ga-dot" aria-label="Slide 3" onclick="setGaSlider('ast-dm', 2)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 4" onclick="setGaSlider('ast-dm', 3)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 5" onclick="setGaSlider('ast-dm', 4)"></button>
                 </div>
-                <div class="ga-counter">1 / 5</div>
+                <div class="ga-counter">1 / 3</div>
             </div>
         </div>
     </section>
@@ -2241,19 +2211,10 @@
     <!-- AST Section 2: Medical Imaging & Clustering -->
     <section class="ga-section">
         <div class="ga-section-header">
-            <h4 class="ga-section-title">Medical Imaging &amp; Clustering <span class="ga-count-pill">4 Papers</span></h4>
+            <h4 class="ga-section-title">Medical Imaging &amp; Clustering <span class="ga-count-pill">3 Papers</span></h4>
         </div>
         <div class="ga-slider" data-slider="ast-img" data-index="0">
             <div class="ga-track">
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_a6_aeca_fmri_2024.svg" alt="Graphical Abstract: AECA Ambiguous-Entropy Clustering for Resting-State fMRIs">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>AECA: An ambiguous-entropy clustering algorithm for the analysis of resting-state fMRIs of human brain and their functional connections</h5>
-                        <p><strong>P. Singh</strong>, Bhavna Saini, and Y.-P. Huang · <em>Modern Physics Letters B</em> (World Scientific), 39 (18), 2550023, 2024 <span class="if-badge">IF = 3.0</span></p>
-                    </div>
-                </div>
                 <div class="ga-slide">
                     <div class="ga-img-wrap">
                         <img src="img/ga_a7_akdc_covid_2024.svg" alt="Graphical Abstract: AKDC Ambiguous Kernel Distance Clustering for COVID-19 CT">
@@ -2261,6 +2222,7 @@
                     <div class="ga-caption">
                         <h5>AKDC: Ambiguous Kernel Distance Clustering Algorithm for COVID-19 CT Scans Analysis</h5>
                         <p><strong>P. Singh</strong> and Y.-P. Huang · <em>IEEE Transactions on Systems, Man and Cybernetics: Systems</em> (IEEE), 54 (10), 6218–6229, 2024 <span class="if-badge">IF = 8.7</span></p>
+                        <a href="https://doi.org/10.1109/tsmc.2024.3418411" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
                 <div class="ga-slide">
@@ -2270,6 +2232,7 @@
                     <div class="ga-caption">
                         <h5>An ambiguous edge detection method for computed tomography scans of coronavirus disease 2019 cases</h5>
                         <p><strong>P. Singh</strong> and Y.-P. Huang · <em>IEEE Transactions on Systems, Man and Cybernetics: Systems</em> (IEEE), 54 (1), 352–364, 2024 <span class="if-badge">IF = 8.7</span></p>
+                        <a href="https://doi.org/10.1109/tsmc.2023.3307393" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
                 <div class="ga-slide">
@@ -2279,6 +2242,7 @@
                     <div class="ga-caption">
                         <h5>Ambiguous D-means fusion clustering algorithm based on ambiguous set theory: Special application in clustering of CT scan images of COVID-19</h5>
                         <p><strong>P. Singh</strong> and S. S. Bose · <em>Knowledge-Based Systems</em> (Elsevier), 231, 107432, 2021 <span class="if-badge">IF = 8.0</span></p>
+                        <a href="https://doi.org/10.1016/j.knosys.2021.107432" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
             </div>
@@ -2291,9 +2255,8 @@
                     <button type="button" class="ga-dot active" aria-label="Slide 1" onclick="setGaSlider('ast-img', 0)"></button>
                     <button type="button" class="ga-dot" aria-label="Slide 2" onclick="setGaSlider('ast-img', 1)"></button>
                     <button type="button" class="ga-dot" aria-label="Slide 3" onclick="setGaSlider('ast-img', 2)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 4" onclick="setGaSlider('ast-img', 3)"></button>
                 </div>
-                <div class="ga-counter">1 / 4</div>
+                <div class="ga-counter">1 / 3</div>
             </div>
         </div>
     </section>
@@ -2301,28 +2264,10 @@
     <!-- AST Section 3: Theoretical Foundations & Logic -->
     <section class="ga-section">
         <div class="ga-section-header">
-            <h4 class="ga-section-title">Theoretical Foundations &amp; Logic <span class="ga-count-pill">4 Papers</span></h4>
+            <h4 class="ga-section-title">Theoretical Foundations &amp; Logic <span class="ga-count-pill">1 Paper</span></h4>
         </div>
         <div class="ga-slider" data-slider="ast-th" data-index="0">
             <div class="ga-track">
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_a10_complex_mandel_2024.svg" alt="Graphical Abstract: Single-Valued Ambiguous Complex Numbers and Mandelbrot Set">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>From Ambiguous Sets to Single-Valued Ambiguous Complex Numbers: Applications in Mandelbrot Set Generation and Vector Directions</h5>
-                        <p><strong>P. Singh</strong> · <em>Modern Physics Letters B</em> (World Scientific), 39 (14), 2450509, 2024 <span class="if-badge">IF = 3.0</span></p>
-                    </div>
-                </div>
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_a11_four_valued_2023.svg" alt="Graphical Abstract: Four-Valued Ambiguous Logic for Control Systems">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>A four-valued ambiguous logic: Application in designing ambiguous inference system for control systems</h5>
-                        <p><strong>P. Singh</strong> and Y.-P. Huang · <em>International Journal of Fuzzy Systems</em> (Springer), DOI: 10.1007/s40815-023-01582-2, 2023 <span class="if-badge">IF = 3.1</span></p>
-                    </div>
-                </div>
                 <div class="ga-slide">
                     <div class="ga-img-wrap">
                         <img src="img/ga_a12_sva_agg_2023.svg" alt="Graphical Abstract: Single-Valued Ambiguous Numbers with Aggregation Operators">
@@ -2330,15 +2275,7 @@
                     <div class="ga-caption">
                         <h5>A general model of ambiguous sets to a single-valued ambiguous numbers with aggregation operators</h5>
                         <p><strong>P. Singh</strong> · <em>Decision Analytics Journal</em> (Elsevier), 08, 100260, 2023 <span class="if-badge">Scopus</span></p>
-                    </div>
-                </div>
-                <div class="ga-slide">
-                    <div class="ga-img-wrap">
-                        <img src="img/ga_a13_perception_2023.svg" alt="Graphical Abstract: Ambiguous Set Theory and Human Perception">
-                    </div>
-                    <div class="ga-caption">
-                        <h5>Ambiguous set theory: A new approach to deal with unconsciousness and ambiguousness of human perception</h5>
-                        <p><strong>P. Singh</strong> · <em>Journal of Neutrosophic and Fuzzy Systems</em> (American Scientific Publishing Group), 05(01), 52–58, 2023 <span class="if-badge">Scopus</span></p>
+                        <a href="https://doi.org/10.1016/j.dajour.2023.100260" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
             </div>
@@ -2349,11 +2286,8 @@
                 </div>
                 <div class="ga-dots">
                     <button type="button" class="ga-dot active" aria-label="Slide 1" onclick="setGaSlider('ast-th', 0)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 2" onclick="setGaSlider('ast-th', 1)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 3" onclick="setGaSlider('ast-th', 2)"></button>
-                    <button type="button" class="ga-dot" aria-label="Slide 4" onclick="setGaSlider('ast-th', 3)"></button>
                 </div>
-                <div class="ga-counter">1 / 4</div>
+                <div class="ga-counter">1 / 1</div>
             </div>
         </div>
     </section>
@@ -2372,6 +2306,7 @@
                     <div class="ga-caption">
                         <h5>A novel model to deal with ambiguous and complex time series: Application to sunspots forecasting</h5>
                         <p><strong>P. Singh</strong> · <em>Knowledge-Based Systems</em> (Elsevier), 329, 114257, 2025 <span class="if-badge">IF = 8.0</span></p>
+                        <a href="https://doi.org/10.1016/j.knosys.2025.114257" class="ga-paper-link" target="_blank" rel="noopener noreferrer">Read Paper <i class="fas fa-external-link-alt" style="font-size: 0.72rem;"></i></a>
                     </div>
                 </div>
             </div>
