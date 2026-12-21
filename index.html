@@ -581,6 +581,106 @@
             font-weight: 500;
         }
 
+        /* Live Citation Metrics Panel */
+        .metrics-panel {
+            margin-top: 22px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px 26px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .metrics-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .metrics-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 0;
+            font-family: var(--font-serif);
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .live-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: var(--font-sans);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: #047857;
+            background: #d1fae5;
+            padding: 3px 9px;
+            border-radius: 999px;
+        }
+
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #10b981;
+            animation: pulseDot 1.8s ease-in-out infinite;
+        }
+
+        .metrics-link {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .metrics-link:hover {
+            text-decoration: underline;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .metric-box {
+            background: var(--bg-page);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 16px 14px;
+            text-align: center;
+        }
+
+        .metric-num {
+            font-family: var(--font-serif);
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.2;
+        }
+
+        .metric-name {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-top: 5px;
+        }
+
+        @media (max-width: 700px) {
+            .metrics-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
         /* Book Grid Styling */
         .book-list {
             display: grid;
@@ -1404,6 +1504,32 @@
                     <div class="highlight-card">
                         <div class="highlight-value">12</div>
                         <div class="highlight-label">International &amp; National Conferences</div>
+                    </div>
+                </div>
+
+                <!-- Live Citation Metrics -->
+                <div class="metrics-panel" id="citationMetrics">
+                    <div class="metrics-header">
+                        <h4 class="metrics-title">Citation Metrics <span class="live-badge"><span class="live-dot"></span>Live via OpenAlex</span></h4>
+                        <a href="https://scholar.google.com/citations?user=7G4pMGcAAAAJ&hl=en" class="metrics-link" target="_blank" rel="noopener noreferrer">View Google Scholar Profile <i class="fas fa-external-link-alt" style="font-size: 0.75rem;"></i></a>
+                    </div>
+                    <div class="metrics-grid">
+                        <div class="metric-box">
+                            <div class="metric-num" id="metricCitations">2,751</div>
+                            <div class="metric-name">Total Citations</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-num" id="metricHIndex">29</div>
+                            <div class="metric-name">h-index</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-num" id="metricI10Index">54</div>
+                            <div class="metric-name">i10-index</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-num" id="metricWorks">116</div>
+                            <div class="metric-name">Indexed Works</div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -2489,8 +2615,49 @@
             }
         });
 
+        async function updateCitationMetrics() {
+            const cacheKey = 'openalexMetrics_A5070176191';
+            const applyMetrics = (m) => {
+                if (typeof m.citations === 'number') {
+                    document.getElementById('metricCitations').textContent = m.citations.toLocaleString();
+                }
+                if (typeof m.hIndex === 'number') {
+                    document.getElementById('metricHIndex').textContent = m.hIndex.toLocaleString();
+                }
+                if (typeof m.i10Index === 'number') {
+                    document.getElementById('metricI10Index').textContent = m.i10Index.toLocaleString();
+                }
+                if (typeof m.works === 'number') {
+                    document.getElementById('metricWorks').textContent = m.works.toLocaleString();
+                }
+            };
+
+            try {
+                const cached = JSON.parse(localStorage.getItem(cacheKey) || 'null');
+                if (cached) applyMetrics(cached);
+            } catch (e) {}
+
+            try {
+                const res = await fetch('https://api.openalex.org/authors/A5070176191', { cache: 'no-store' });
+                if (!res.ok) throw new Error('OpenAlex fetch failed');
+                const data = await res.json();
+                const stats = data.summary_stats || {};
+                const metrics = {
+                    citations: data.cited_by_count,
+                    hIndex: stats.h_index,
+                    i10Index: stats.i10_index,
+                    works: data.works_count
+                };
+                applyMetrics(metrics);
+                localStorage.setItem(cacheKey, JSON.stringify(metrics));
+            } catch (err) {
+                // Keep initial/cached values if offline
+            }
+        }
+
         document.addEventListener('DOMContentLoaded', function () {
             updateVisitorCount();
+            updateCitationMetrics();
             updateDateTime();
             setInterval(updateDateTime, 1000);
         });
