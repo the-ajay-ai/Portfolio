@@ -581,105 +581,7 @@
             font-weight: 500;
         }
 
-        /* Live Citation Metrics Panel */
-        .metrics-panel {
-            margin-top: 22px;
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 22px 26px;
-            box-shadow: var(--shadow-sm);
-        }
-
-        .metrics-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-bottom: 16px;
-        }
-
-        .metrics-title {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin: 0;
-            font-family: var(--font-serif);
-            font-size: 1.12rem;
-            font-weight: 700;
-            color: var(--text-primary);
-        }
-
-        .live-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-family: var(--font-sans);
-            font-size: 0.72rem;
-            font-weight: 600;
-            color: #047857;
-            background: #d1fae5;
-            padding: 3px 9px;
-            border-radius: 999px;
-        }
-
-        .live-dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: #10b981;
-            animation: pulseDot 1.8s ease-in-out infinite;
-        }
-
-        .metrics-link {
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: var(--accent);
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-        }
-
-        .metrics-link:hover {
-            text-decoration: underline;
-        }
-
-        .metrics-grid {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 14px;
-        }
-
-        .metric-box {
-            background: var(--bg-page);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 16px 14px;
-            text-align: center;
-        }
-
-        .metric-num {
-            font-family: var(--font-serif);
-            font-size: 1.55rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            line-height: 1.2;
-        }
-
-        .metric-name {
-            font-size: 0.8rem;
-            font-weight: 500;
-            color: var(--text-muted);
-            margin-top: 5px;
-        }
-
-        @media (max-width: 700px) {
-            .metrics-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
+        /* Live Citation Metrics Panel removed per author feedback (OpenAlex differs from Google Scholar) */
 
         /* Book Grid Styling */
         .book-list {
@@ -1528,32 +1430,6 @@
                         <div class="highlight-label">International &amp; National Conferences</div>
                     </div>
                 </div>
-
-                <!-- Live Citation Metrics -->
-                <div class="metrics-panel" id="citationMetrics">
-                    <div class="metrics-header">
-                        <h4 class="metrics-title">Citation Metrics <span class="live-badge"><span class="live-dot"></span>Live via OpenAlex</span></h4>
-                        <a href="https://scholar.google.com/citations?user=7G4pMGcAAAAJ&hl=en" class="metrics-link" target="_blank" rel="noopener noreferrer">View Google Scholar Profile <i class="fas fa-external-link-alt" style="font-size: 0.75rem;"></i></a>
-                    </div>
-                    <div class="metrics-grid">
-                        <div class="metric-box">
-                            <div class="metric-num" id="metricCitations">2,751</div>
-                            <div class="metric-name">Total Citations</div>
-                        </div>
-                        <div class="metric-box">
-                            <div class="metric-num" id="metricHIndex">29</div>
-                            <div class="metric-name">h-index</div>
-                        </div>
-                        <div class="metric-box">
-                            <div class="metric-num" id="metricI10Index">54</div>
-                            <div class="metric-name">i10-index</div>
-                        </div>
-                        <div class="metric-box">
-                            <div class="metric-num" id="metricWorks">116</div>
-                            <div class="metric-name">Indexed Works</div>
-                        </div>
-                    </div>
-                </div>
             </div>
             <!-- Home Section End -->
 
@@ -1566,7 +1442,7 @@
             <p>He has published numerous papers in refereed SCI journals, conference proceedings, book chapters, and books. His research articles can be found in IEEE Transactions on Systems, Man and Cybernetics: Systems, Information Sciences (Elsevier), Artificial Intelligence in Medicine (Elsevier), Computer Methods and Programs in Biomedicine (Elsevier), Knowledge-Based Systems (Elsevier), International Journal of Approximate Reasoning (Elsevier), Engineering Applications of Artificial Intelligence (Elsevier), Applied Soft Computing (Elsevier), Journal of Computational Science (Elsevier), Computers in Industry (Elsevier), Expert Systems With Applications (Elsevier), among others.</p>
             <p>His research interests include ambiguous set theory, optimization algorithms (especially quantum-based optimization), time series forecasting, image analysis, fMRI data analysis, machine learning, and mathematical modeling and simulation.</p>
             <p>Dr. Singh has been awarded a Postdoctoral Research Fellowship from the Ministry of Science and Technology, Taiwan, in March 2019. He also received the prestigious International Visiting Research Fellowship from the Foundation for Polish Science, Poland, in 2020.</p>
-            <b><p>Dr. Singh's name has been continuously listed among the world's top 2% of scientists in 2023 and 2024.</p></b>
+            <b><p>Dr. Singh's name has been continuously listed among the world's top 2% of scientists in 2023–2026.</p></b>
         </div>
 <!-- About Myself content end here -->
 
@@ -1787,9 +1663,9 @@
       
 <li> <strong>P. Singh</strong>, An investigation of ambiguous sets and their application to decision-making from partial order to lattice ambiguous sets. Decision Analytics Journal (Elsevier), 08, 100286, 2023.</li>
 <li> <strong>P. Singh</strong>, A general model of ambiguous sets to a single-valued ambiguous numbers with aggregation operators. Decision Analytics Journal (Elsevier), 08, 100260, 2023.</li>
-<li> <strong>P. Singh</strong>, Ambiguous set theory: A new approach to deal with unconsciousness and ambiguousness of human perception. Journal of Neutrosophic and Fuzzy Systems (American Scientific Publishing Group), 05(01), 52--58, 2023.</li>
+<li> <strong>P. Singh</strong>, Ambiguous set theory: A new approach to deal with unconsciousness and ambiguousness of human perception. Journal of Neutrosophic and Fuzzy Systems (American Scientific Publishing Group), 05(01), 52–58, 2023.</li>
 <h3>Year: 2022</h3>
-<li> <strong>P. Singh</strong>,  Marcin W&#261;torek, Anna Ceglarek, Magdalena F&#261;frowicz, and Pawe&#322; O&#347;wi&#281;cimka, Analysis of fMRI Time Series: Neutrosophic-Entropy Based Clustering Algorithm. Journal of Advances in Information Technology, 13(3), 224--229, 2022.</li>
+<li> <strong>P. Singh</strong>,  Marcin W&#261;torek, Anna Ceglarek, Magdalena F&#261;frowicz, and Pawe&#322; O&#347;wi&#281;cimka, Analysis of fMRI Time Series: Neutrosophic-Entropy Based Clustering Algorithm. Journal of Advances in Information Technology, 13(3), 224–229, 2022.</li>
 </ol>
 </div>
 </div>
@@ -1812,7 +1688,7 @@
 
     <li>
         <strong>P. Singh</strong>, M. W&#261;torek, A. Ceglarek, M. F&#261;frowicz and P. O&#347;wi&#281;cimka. Analysis of fMRI Time Series: Neutrosophic-Entropy based Clustering Algorithm. 
-        <em>Proc. of 8th Intl. Conference on Soft Computing and Machine Intelligence (ISCMI 2021)</em>, Cairo, Egypt, pp. XX--XX, Nov. 26-27, 2021.
+        <em>Proc. of 8th Intl. Conference on Soft Computing and Machine Intelligence (ISCMI 2021)</em>, Cairo, Egypt, pp. XX–XX, Nov. 26-27, 2021.
     </li>
 <h3>Year: 2020</h3>
 
@@ -1824,11 +1700,11 @@
 
     <li>
         <strong>P. Singh</strong>, Y.-P. Huang and T.-T. Lee. A Novel Ambiguous Set Theory to Represent Uncertainty and its Application to Brain MR Image Segmentation. 
-        <em>Proc. of IEEE Int. Conf. on Systems, Man, and Cybernetics (SMC 2019)</em>, Bari, Italy, pp. 2460-2465, Oct. 06--09, 2019.
+        <em>Proc. of IEEE Int. Conf. on Systems, Man, and Cybernetics (SMC 2019)</em>, Bari, Italy, pp. 2460-2465, Oct. 06–09, 2019.
     </li>
     <li>
         <strong>P. Singh</strong>, Y.-P. Huang and T.-T. Lee. A Method for High-Resolution Satellite Image Compression using Type-1 and Type-2 Fuzzy Sets. 
-        <em>Proc. of IEEE Int. Conf. on System and Engineering (ICSSE 2019)</em>, Dong Hoi City, Quang Binh, Vietnam, pp. 103--108, July 19-21, 2019.
+        <em>Proc. of IEEE Int. Conf. on System and Engineering (ICSSE 2019)</em>, Dong Hoi City, Quang Binh, Vietnam, pp. 103–108, July 19-21, 2019.
     </li>
 <h3>Year: 2018</h3>
 
@@ -1881,9 +1757,6 @@
     </li>
     <li>
         <strong>P. Singh</strong>. Hybrid Soft Computing Approaches: Research and Applications, chapter <em>Neuro-Fuzzy Hybridized Model for Seasonal Rainfall Forecasting: A Case Study in Stock Index Forecasting</em>, pp. 361-385, <u>Springer-Verlag/Heidelberg</u>, 2015.
-    </li>
-    <li>
-        S.K. Singh, M. Borah, and <strong>P. Singh</strong>. Introduction to Computer and Applied Mathematics, chapter <em>Comparative study of Genetic algorithms, Modified-PSO, and Modified-Simulated Annealing on some Difficult Benchmark Test Functions</em>, pp. 116-124, <u>RM Research International Pvt. Ltd. (Singapore)</u>, 2023.
     </li>
 </ol>
     </div>
@@ -2554,49 +2427,8 @@
             }
         });
 
-        async function updateCitationMetrics() {
-            const cacheKey = 'openalexMetrics_A5070176191';
-            const applyMetrics = (m) => {
-                if (typeof m.citations === 'number') {
-                    document.getElementById('metricCitations').textContent = m.citations.toLocaleString();
-                }
-                if (typeof m.hIndex === 'number') {
-                    document.getElementById('metricHIndex').textContent = m.hIndex.toLocaleString();
-                }
-                if (typeof m.i10Index === 'number') {
-                    document.getElementById('metricI10Index').textContent = m.i10Index.toLocaleString();
-                }
-                if (typeof m.works === 'number') {
-                    document.getElementById('metricWorks').textContent = m.works.toLocaleString();
-                }
-            };
-
-            try {
-                const cached = JSON.parse(localStorage.getItem(cacheKey) || 'null');
-                if (cached) applyMetrics(cached);
-            } catch (e) {}
-
-            try {
-                const res = await fetch('https://api.openalex.org/authors/A5070176191', { cache: 'no-store' });
-                if (!res.ok) throw new Error('OpenAlex fetch failed');
-                const data = await res.json();
-                const stats = data.summary_stats || {};
-                const metrics = {
-                    citations: data.cited_by_count,
-                    hIndex: stats.h_index,
-                    i10Index: stats.i10_index,
-                    works: data.works_count
-                };
-                applyMetrics(metrics);
-                localStorage.setItem(cacheKey, JSON.stringify(metrics));
-            } catch (err) {
-                // Keep initial/cached values if offline
-            }
-        }
-
         document.addEventListener('DOMContentLoaded', function () {
             updateVisitorCount();
-            updateCitationMetrics();
             updateDateTime();
             setInterval(updateDateTime, 1000);
         });
