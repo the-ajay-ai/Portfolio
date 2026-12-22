@@ -581,7 +581,106 @@
             font-weight: 500;
         }
 
-        /* Live Citation Metrics Panel removed per author feedback (OpenAlex differs from Google Scholar) */
+        /* Verified Google Scholar Citation Metrics Panel */
+        .scholar-panel {
+            margin-top: 22px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px 26px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .scholar-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .scholar-title {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 0;
+            font-family: var(--font-serif);
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .scholar-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: var(--font-sans);
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: #1e40af;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .scholar-link {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .scholar-link:hover {
+            text-decoration: underline;
+        }
+
+        .scholar-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .scholar-box {
+            background: var(--bg-page);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 18px 14px;
+            text-align: center;
+        }
+
+        .scholar-num {
+            font-family: var(--font-serif);
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.2;
+        }
+
+        .scholar-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-body);
+            margin-top: 6px;
+        }
+
+        .scholar-sub {
+            font-size: 0.76rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        @media (max-width: 640px) {
+            .scholar-grid {
+                grid-template-columns: 1fr;
+            }
+        }
 
         /* Book Grid Styling */
         .book-list {
@@ -1450,6 +1549,31 @@
                     <div class="highlight-card">
                         <div class="highlight-value">12</div>
                         <div class="highlight-label">International &amp; National Conferences</div>
+                    </div>
+                </div>
+
+                <!-- Verified Google Scholar Citation Metrics -->
+                <div class="scholar-panel" id="scholarMetrics">
+                    <div class="scholar-header">
+                        <h4 class="scholar-title">Google Scholar Metrics <span class="scholar-badge"><i class="fas fa-check-circle" style="font-size: 0.7rem;"></i> Verified Dec 22, 2026</span></h4>
+                        <a href="https://scholar.google.com/citations?user=7G4pMGcAAAAJ&hl=en" class="scholar-link" target="_blank" rel="noopener noreferrer">View Live Google Scholar Profile <i class="fas fa-external-link-alt" style="font-size: 0.75rem;"></i></a>
+                    </div>
+                    <div class="scholar-grid">
+                        <div class="scholar-box">
+                            <div class="scholar-num">2,446</div>
+                            <div class="scholar-name">Citations</div>
+                            <div class="scholar-sub">Since 2021: 1,738</div>
+                        </div>
+                        <div class="scholar-box">
+                            <div class="scholar-num">31</div>
+                            <div class="scholar-name">h-index</div>
+                            <div class="scholar-sub">Since 2021: 27</div>
+                        </div>
+                        <div class="scholar-box">
+                            <div class="scholar-num">44</div>
+                            <div class="scholar-name">i10-index</div>
+                            <div class="scholar-sub">Since 2021: 41</div>
+                        </div>
                     </div>
                 </div>
             </div>
